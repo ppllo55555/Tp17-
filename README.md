@@ -2,13 +2,13 @@
 
 | | |
 |---|---|
-| **Colegio** | IPET Nº 249 "Nicolás Copérnico" – Córdoba |
+| **Colegio** | IPET Nº 249 "Nicolás Copérnico" – Córdoba Capital |
 | **Especialidad** | Informática |
 | **Asignatura** | Laboratorio de Programación |
 | **Curso** | 6° G |
 | **Año** | 2026 |
-| **Alumno** | _tito santiago_ |
-| **Trabajo** | Trabajo Práctico Recuperatorio: Personalización y Despliegue de *Icy Tower* |
+| **Alumno** | _Kevin Romero_ |
+| **Trabajo** | Trabajo Práctico Recuperatorio de Informatica: Personalización y Despliegue de *Icy Tower* |
 
 ▶️ **Jugar online (GitHub Pages):** _COMPLETAR: https://TU-USUARIO.github.io/NOMBRE-DEL-REPO/_
 
