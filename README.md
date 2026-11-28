@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Institución** | IPET Nº 249 "Nicolás Copérnico" – Córdoba |
+| **Institución** | IPET Nº 249 "Nicolás Copérnico" – Córdoba capital |
 | **Orientación** | Informática |
 | **Materia** | Laboratorio de Programación |
 | **Curso** | 6° G |
 | **Año** | 2026 |
-| **Estudiante** | _tito santiago_ |
+| **Estudiante** | _Kevin Romero_ |
 | **Actividad** | Trabajo Práctico Recuperatorio: Adaptación y Publicación de *Icy Tower* |
 
 ▶️ **Probar en línea (GitHub Pages):** _COMPLETAR: https://TU-USUARIO.github.io/NOMBRE-DEL-REPO/_
