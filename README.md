@@ -19,7 +19,7 @@
 Este proyecto es una adaptación del juego **Icy Tower** (HTML, CSS y JavaScript) del repositorio
 [chavi362/Icy-Tower](https://github.com/chavi362/Icy-Tower), publicado bajo licencia MIT.
 Toda la lógica del juego, el sistema de usuarios y la estructura base pertenecen al proyecto original y a sus colaboradores.
-El escudo del IPET Nº 249 pertenece al colegio.
+El escudo del IPET Nº 249 Nicolas Cópernico pertenece al colegio respectivo.
 
 ## 🎨 Resumen de la adaptación
 
