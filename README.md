@@ -7,7 +7,7 @@
 | **Asignatura** | Laboratorio de Programación |
 | **Curso** | 6° G |
 | **Año** | 2026 |
-| **Alumno** | **Kevin Romero** |
+| **Alumno** | _tito santiago_ |
 | **Trabajo** | Trabajo Práctico Recuperatorio: Personalización y Despliegue de *Icy Tower* |
 
 ▶️ **Jugar online (GitHub Pages):** _COMPLETAR: https://TU-USUARIO.github.io/NOMBRE-DEL-REPO/_
@@ -25,7 +25,7 @@ El escudo del IPET Nº 249 pertenece al colegio.
 
 **Identidad visual del colegio**
 - Paleta institucional: **bordó `#7B1E3A`**, **amarillo `#F2C200`**, **rojo `#C8102E`** y **blanco**. Las variables están definidas en `css/school-theme.css`.
-- Fondo de campus astronómico y laboratorio tecnológico con cielo nocturno; muro de torre en tonos bordó; títulos y detalles en amarillo y blanco.
+- Fondo celeste con nieve → degradé bordó; ladrillos naranjas → ladrillos bordó; títulos azul metálico → amarillo metálico.
 - Plataformas en colores del colegio: amarilla (nivel inicial), blanca y roja a medida que se avanza.
 - Personajes con ropa en bordó y amarillo.
 - **Escudo del IPET Nº 249** y datos del colegio y la especialidad visibles en cada pantalla (portada, menús y pantalla de juego).
@@ -64,7 +64,7 @@ Todos los cambios están marcados en el código con comentarios `[IPET 249]` (in
 | `css/*.css` (8 archivos) | Colores originales (dorado, azul, magenta) reemplazados por las variables de la paleta del colegio. |
 | `html/*.html` (8 archivos) | Se carga `school-theme.css`, se agrega el escudo, se traducen los textos y se corrigen rutas. `tower.html` suma el HUD de piso y el mensaje de Game Over. |
 | `js/login-sign-in.js`, `js/iframe-hello-user.js`, `js/game-scores.js` | Solo se traducen textos al español (no cambia la lógica). |
-| `image/*` | Se renovaron las imágenes de fondo y portada con una ambientación de observatorio, campus y laboratorio de Informática en tonos bordó y dorado. Se conserva `escudo-ipet249.png` como distintivo institucional; las plataformas mantienen la paleta bordó, amarilla, roja y blanca. |
+| `image/*` | Imágenes recoloreadas con la paleta (fondo, ladrillos, plataformas, títulos, personajes, logo, íconos) y `escudo-ipet249.png` (nuevo). |
 | `index.html` (**nuevo**) | Redirige a `html/home-page.html` para que la URL de GitHub Pages abra el juego directamente. |
 
 ## 🎮 Instrucciones de uso

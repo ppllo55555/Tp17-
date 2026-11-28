@@ -16,8 +16,3 @@
 
 - **La IA:** recoloreó las imágenes con un script, modificó los HTML, CSS y JS, escribió la lógica nueva de `tower.js`, redactó el `README.md` y probó el juego en un navegador automatizado.
 - **Yo:** _COMPLETAR: qué revisé, qué probé, qué cambié o ajusté por mi cuenta, y cómo resolví algún inconveniente técnico._
-
-
-## Recursos visuales de la edición Copérnico
-
-Se generaron recursos gráficos originales para esta adaptación: un fondo de campus astronómico y laboratorio tecnológico, una textura de torre en tonos bordó y una portada pixel-art con referencias al IPET Nº 249 “Nicolás Copérnico”. Se conservaron los nombres y las rutas de los archivos de imagen para no alterar la estructura del proyecto. **Verificación pendiente del alumno:** revisar las pantallas en el navegador y confirmar que cada imagen se visualice correctamente.
