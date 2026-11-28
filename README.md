@@ -2,97 +2,97 @@
 
 | | |
 |---|---|
-| **Institución** | IPET Nº 249 "Nicolás Copérnico" – Córdoba capital |
-| **Orientación** | Informática |
-| **Materia** | Laboratorio de Programación |
+| **Colegio** | IPET Nº 249 "Nicolás Copérnico" – Córdoba |
+| **Especialidad** | Informática |
+| **Asignatura** | Laboratorio de Programación |
 | **Curso** | 6° G |
 | **Año** | 2026 |
-| **Estudiante** | _Kevin Romero_ |
-| **Actividad** | Trabajo Práctico Recuperatorio: Adaptación y Publicación de *Icy Tower* |
+| **Alumno** | **Kevin Romero** |
+| **Trabajo** | Trabajo Práctico Recuperatorio: Personalización y Despliegue de *Icy Tower* |
 
-▶️ **Probar en línea (GitHub Pages):** _COMPLETAR: https://TU-USUARIO.github.io/NOMBRE-DEL-REPO/_
+▶️ **Jugar online (GitHub Pages):** _COMPLETAR: https://TU-USUARIO.github.io/NOMBRE-DEL-REPO/_
 
 ---
 
-## 📌 Créditos y proyecto base
+## 📌 Créditos y repositorio base
 
-Este desarrollo consiste en una versión adaptada del juego **Icy Tower** (construido en HTML, CSS y JavaScript) tomada del repositorio
-[chavi362/Icy-Tower](https://github.com/chavi362/Icy-Tower), distribuido bajo licencia MIT.
-Tanto la mecánica principal del juego como el manejo de cuentas y la arquitectura base corresponden al trabajo original y sus autores.
-El emblema del IPET Nº 249 es propiedad de la institución educativa.
+Este proyecto es una adaptación del juego **Icy Tower** (HTML, CSS y JavaScript) del repositorio
+[chavi362/Icy-Tower](https://github.com/chavi362/Icy-Tower), publicado bajo licencia MIT.
+Toda la lógica del juego, el sistema de usuarios y la estructura base pertenecen al proyecto original y a sus colaboradores.
+El escudo del IPET Nº 249 pertenece al colegio.
 
-## 🎨 Detalles de la personalización
+## 🎨 Resumen de la adaptación
 
-**Identidad estética institucional**
-- Colores oficiales: **bordó `#7B1E3A`**, **amarillo `#F2C200`**, **rojo `#C8102E`** y **blanco**. Estas variables se encuentran declaradas en `css/school-theme.css`.
-- Cielo celeste con nieve → fondo degradado en tono bordó; bloques naranjas → ladrillos en bordó; encabezados azul metálico → amarillo metálico.
-- Escalones con los colores institucionales: amarillo (al comienzo), blanco y rojo conforme se sube en la torre.
-- Personajes vestidos con indumentaria en bordó y amarillo.
-- **Escudo del IPET Nº 249** junto a la información del colegio y la orientación presentes en todas las vistas (inicio, menús y partida).
-- Toda la interfaz fue pasada al español (opciones de menú, registros y avisos dentro del juego).
+**Identidad visual del colegio**
+- Paleta institucional: **bordó `#7B1E3A`**, **amarillo `#F2C200`**, **rojo `#C8102E`** y **blanco**. Las variables están definidas en `css/school-theme.css`.
+- Fondo de campus astronómico y laboratorio tecnológico con cielo nocturno; muro de torre en tonos bordó; títulos y detalles en amarillo y blanco.
+- Plataformas en colores del colegio: amarilla (nivel inicial), blanca y roja a medida que se avanza.
+- Personajes con ropa en bordó y amarillo.
+- **Escudo del IPET Nº 249** y datos del colegio y la especialidad visibles en cada pantalla (portada, menús y pantalla de juego).
+- Interfaz traducida al español (menús, formularios, mensajes del juego).
 
-**Ambientación de Informática (programación en JavaScript)**
-- **Niveles temáticos:** cada 10 escalones (30 puntos) se avanza de nivel: *Hardware → Sistemas operativos → Redes → Programación → Bases de datos → Ciberseguridad → Inteligencia artificial → Nivel Copérnico 249*.
-- **Incremento gradual de dificultad:** a mayor altura alcanzada, mayor es la velocidad de ascenso de la torre.
-- **Frases personalizadas** al iniciar (“¡A LA TORRE!”) y al finalizar la partida (“Segmentation fault (core dumped)”, “Error 404: plataforma no encontrada”…).
+**Temática de Informática (lógica en JavaScript)**
+- **Pisos temáticos:** cada 10 plataformas (30 puntos) se sube de piso: *Hardware → Sistemas operativos → Redes → Programación → Bases de datos → Ciberseguridad → Inteligencia artificial → Nivel Copérnico 249*.
+- **Dificultad progresiva:** cuanto más alto el piso, más rápido sube la torre.
+- **Mensajes propios** al empezar (“¡A LA TORRE!”) y al perder (“Segmentation fault (core dumped)”, “Error 404: plataforma no encontrada”…).
 
-**Ajustes técnicos (compatibilidad con GitHub Pages)**
-- `icy-tower-home.html` intentaba cargar `../JS_GAME/score.js`, un directorio inexistente → se quitó esa llamada rota.
-- Se cambió el nombre de `high scores.png` a `high_scores.png` (los espacios en nombres de archivos generan inconvenientes en direcciones web).
-- Se incorporó `<meta charset>` en `game-scores.html` porque las tildes se visualizaban de forma incorrecta.
-- Se comprobó que **todas las rutas sean relativas** y coincidan exactamente en mayúsculas y minúsculas (ya que GitHub Pages diferencia `Home.html` de `home.html`).
+**Correcciones técnicas (portabilidad en GitHub Pages)**
+- `icy-tower-home.html` cargaba `../JS_GAME/score.js`, una carpeta que no existe → se eliminó la referencia rota.
+- `high scores.png` se renombró a `high_scores.png` (los espacios en nombres de archivo dan problemas en URLs).
+- `game-scores.html` no tenía `<meta charset>` y los acentos se veían mal → se agregó.
+- Se verificó que **todas las rutas son relativas** y respetan mayúsculas/minúsculas (GitHub Pages distingue entre `Home.html` y `home.html`).
 
-## 🔧 Archivos editados y modificaciones realizadas (Etapa 3)
+## 🔧 Archivos modificados y qué cambió (Etapa 3)
 
-### `js/tower.js` (funcionamiento del juego)
+### `js/tower.js` (lógica del juego)
 
-| Comportamiento en el código base | Funcionamiento actual |
+| Qué hacía el código original | Qué hace ahora |
 |---|---|
-| `movingScreen()` desplazaba los escalones hacia abajo a un **ritmo constante**: `blocks[i].y + gameConf.velocity[1]`. | Implementa la nueva función `currentSpeed()`: `velocidad_base + piso × 0.04`, con un límite máximo del **doble** de la velocidad inicial. A medida que subís, la torre acelera. |
-| El único avance visible eran los "steps" (al llegar a 25 y 50 puntos se modifica el diseño de los escalones y comienzan a desplazarse). | Se **conservan** dichos steps y se incorporan los **pisos**: `checkFloor()` obtiene `piso = Math.floor(puntaje / 30)`. Cuando se supera un piso, actualiza el registro y prepara un aviso visual. |
-| No existía notificación alguna al subir de etapa. | `drawFloorBanner()` muestra un letrero dentro del canvas (“PISO 2 · Redes”) por 2,5 segundos, mientras que `updateFloorHud()` refresca el indicador “Piso N” al lado de la pantalla de juego. |
-| Al arrancar mostraba “LET'S START” y al terminar “your score is …”. Los textos usaban degradados en magenta, verde, rojo y azul. | Ahora muestra “¡A LA TORRE!” y “puntaje: …”. Los degradados emplean tonos amarillo y blanco. |
-| En la derrota únicamente se veía “GAME OVER”. | `showGameOverMessage()` selecciona aleatoriamente una frase relacionada con programación e indica el piso máximo alcanzado. |
+| `movingScreen()` movía las plataformas hacia abajo con una **velocidad fija**: `blocks[i].y + gameConf.velocity[1]`. | Usa la función nueva `currentSpeed()`: `velocidad_base + piso × 0.04`, con tope del **doble** de la velocidad base. Cuanto más alto llegás, más rápido sube la torre. |
+| La única progresión eran los "steps" (a los 25 y 50 puntos cambia la imagen de las plataformas y empiezan a moverse). | Se **mantienen** esos steps y se suman los **pisos**: `checkFloor()` calcula `piso = Math.floor(puntaje / 30)`. Si el piso aumentó, guarda el nuevo piso y arma un cartel. |
+| No había ningún aviso al avanzar. | `drawFloorBanner()` dibuja un cartel en el canvas (“PISO 2 · Redes”) durante 2,5 segundos, y `updateFloorHud()` actualiza el recuadro “Piso N” al costado del juego. |
+| Al empezar decía “LET'S START” y al perder “your score is …”. Los degradés de los textos eran magenta/verde/rojo/azul. | Dice “¡A LA TORRE!” y “puntaje: …”. Los degradés usan amarillo y blanco. |
+| Al perder solo aparecía “GAME OVER”. | `showGameOverMessage()` elige al azar un mensaje de programación y muestra a qué piso llegaste. |
 
-Cada intervención en el código está señalizada mediante comentarios `[IPET 249]` (detallando su estado previo).
+Todos los cambios están marcados en el código con comentarios `[IPET 249]` (indicando cómo era antes).
 
-### Resto de los archivos
+### Otros archivos
 
-| Archivo | Modificación |
+| Archivo | Cambio |
 |---|---|
-| `css/school-theme.css` (**nuevo**) | Definición de colores institucionales, estilos para el escudo, indicador lateral de piso, tabla de puntuación y cartel de fin de partida. |
-| `css/*.css` (8 archivos) | Sustitución de los tonos originales (dorado, azul, magenta) por las variables cromáticas del colegio. |
-| `html/*.html` (8 archivos) | Vinculación de `school-theme.css`, inserción del escudo, traducción de contenidos y arreglo de rutas. `tower.html` incorpora además el indicador de piso y el aviso de Game Over. |
-| `js/login-sign-in.js`, `js/iframe-hello-user.js`, `js/game-scores.js` | Únicamente adaptación de mensajes al español (sin alterar su funcionamiento). |
-| `image/*` | Gráficos adaptados a la paleta institucional (escenario, muros, escalones, carteles, personajes, logotipo, íconos) y agregado de `escudo-ipet249.png` (nuevo). |
-| `index.html` (**nuevo**) | Redirecciona automáticamente hacia `html/home-page.html` para iniciar el juego directamente desde el enlace principal de GitHub Pages. |
+| `css/school-theme.css` (**nuevo**) | Variables de la paleta del colegio, estilo del escudo, HUD del piso, panel de puntaje y mensaje de Game Over. |
+| `css/*.css` (8 archivos) | Colores originales (dorado, azul, magenta) reemplazados por las variables de la paleta del colegio. |
+| `html/*.html` (8 archivos) | Se carga `school-theme.css`, se agrega el escudo, se traducen los textos y se corrigen rutas. `tower.html` suma el HUD de piso y el mensaje de Game Over. |
+| `js/login-sign-in.js`, `js/iframe-hello-user.js`, `js/game-scores.js` | Solo se traducen textos al español (no cambia la lógica). |
+| `image/*` | Se renovaron las imágenes de fondo y portada con una ambientación de observatorio, campus y laboratorio de Informática en tonos bordó y dorado. Se conserva `escudo-ipet249.png` como distintivo institucional; las plataformas mantienen la paleta bordó, amarilla, roja y blanca. |
+| `index.html` (**nuevo**) | Redirige a `html/home-page.html` para que la URL de GitHub Pages abra el juego directamente. |
 
-## 🎮 Guía de juego
+## 🎮 Instrucciones de uso
 
-1. Ingresá al juego (usando el enlace de GitHub Pages situado arriba).
-2. **Creá tu cuenta** ingresando tu nombre, un email y una clave (de al menos 8 caracteres, combinando letras y números). La información queda almacenada localmente en tu navegador (`localStorage`).
-3. Presioná la imagen del centro → **Nuevo juego** → seleccioná un personaje → definí la dificultad.
-4. Indicá si deseás activar el sonido de fondo y ¡empezá a subir!
+1. Abrí el juego (enlace de GitHub Pages arriba).
+2. **Registrate** con tu nombre, un correo y una contraseña (mínimo 8 caracteres, con letras y números). Los datos se guardan solo en tu navegador (`localStorage`).
+3. Tocá la imagen central → **Nuevo juego** → elegí tu personaje → elegí el nivel.
+4. Elegí si querés música de fondo y ¡a escalar!
 
-**Dificultades:** *Principiante*, *Avanzado* y *Campeones* modifican tanto la rapidez de la torre como la separación entre escalones.
+**Niveles:** *Principiante*, *Avanzado* y *Campeones* cambian la velocidad de la torre y la distancia entre plataformas.
 
-### Mandos
+### Controles
 
-| Tecla / acción táctil | Función |
+| Tecla / gesto | Acción |
 |---|---|
-| ⬅️ / ➡️ | Desplazarse hacia la izquierda / derecha |
-| ⬆️ (sostener) | Saltar (a mayor tiempo presionada, mayor altura de salto) |
-| Dispositivos móviles: pulsar la pantalla / deslizar hacia los lados | Saltar / desplazarse |
+| ⬅️ / ➡️ | Moverse a la izquierda / derecha |
+| ⬆️ (mantener) | Saltar (cuanto más se mantiene, más alto) |
+| Celular: tocar la pantalla / deslizar a los costados | Saltar / moverse |
 
-**Sistema de puntos:** se suman 3 puntos por cada escalón alcanzado. Caer al fondo luego de haber superado las plataformas iniciales finaliza la partida.
+**Puntaje:** 3 puntos por cada plataforma en la que saltás. Si tocás el piso después de pasar las primeras plataformas, se termina el juego.
 
-## 💻 Ejecución en computadora local
+## 💻 Ejecutar en local
 
-El juego **no inicia** si se abre el archivo HTML directamente con doble clic (por bloqueos de seguridad del navegador). Es necesario levantar un servidor local:
+El juego **no funciona** abriendo el HTML con doble clic (el navegador bloquea recursos). Usá un servidor local:
 
-- En VS Code → complemento **Live Server** → clic derecho sobre `html/home-page.html` → *Open with Live Server*, o bien
-- Ejecutar `python -m http.server` dentro del directorio del proyecto e ingresar a `http://localhost:8000/html/home-page.html`.
+- VS Code → extensión **Live Server** → clic derecho en `html/home-page.html` → *Open with Live Server*, o
+- `python -m http.server` en la carpeta del proyecto y abrir `http://localhost:8000/html/home-page.html`.
 
-## 🤖 Empleo de Inteligencia Artificial
+## 🤖 Uso de Inteligencia Artificial
 
-El registro detallado de uso se encuentra disponible en [`AI_LOG.md`](AI_LOG.md).
+La tabla de transparencia está en [`AI_LOG.md`](AI_LOG.md).
