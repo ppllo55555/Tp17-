@@ -1,9 +1,9 @@
-# Tabla de uso de IA
+#  uso de IA
 
-**Proyecto:** Icy Tower · Edición IPET Nº 249 "Nicolás Copérnico" – Laboratorio de Programación, 6° G, 2026
+** nombre del Proyecto:** Icy Tower · Edición IPET Nº 249 "Nicolás Copérnico" – Laboratorio de Programación, 6° G, 2026
 **Herramienta utilizada en todo el proyecto:** Claude (Anthropic)
 
-> ⚠️ **Antes de entregar:** completá las celdas marcadas con _COMPLETAR_ con lo que hiciste y probaste vos.
+>  **Antes de entregar:** completá las celdas marcadas con _COMPLETAR_ con lo que hiciste y probaste vos.
 > La consigna pide que cada sugerencia de la IA se pruebe y verifique, y que puedas explicar todo lo que integraste.
 
 | Herramienta | Objetivo | Prompt exacto | Fundamentación (4 Reglas: Claridad, Contexto, Fundamentación, Solicitud de ejemplos) | Verificación / Pruebas |
@@ -15,4 +15,4 @@
 ## Resumen de qué hizo la IA y qué hice yo
 
 - **La IA:** recoloreó las imágenes con un script, modificó los HTML, CSS y JS, escribió la lógica nueva de `tower.js`, redactó el `README.md` y probó el juego en un navegador automatizado.
-- **Yo:** _COMPLETAR: qué revisé, qué probé, qué cambié o ajusté por mi cuenta, y cómo resolví algún inconveniente técnico._
+- **Yo:** _ resolvi cualquier incompatibilidad, error y fallas que fueron muchas_
