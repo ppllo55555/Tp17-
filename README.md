@@ -7,7 +7,7 @@
 | **Asignatura** | Laboratorio de Programación |
 | **Curso** | 6° G |
 | **Año** | 2026 |
-| **Alumno** | _tito santiago_ |
+| **Alumno** | _Kevin Romero_ |
 | **Trabajo** | Trabajo Práctico Recuperatorio: Personalización y Despliegue de *Icy Tower* |
 
 ▶️ **Jugar online (GitHub Pages):** _COMPLETAR: https://TU-USUARIO.github.io/NOMBRE-DEL-REPO/_
